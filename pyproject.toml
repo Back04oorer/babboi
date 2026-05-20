@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "majiang-sl-baseline"
+version = "0.1.0"
+description = "Supervised learning baseline for Riichi Mahjong full-action cloning from Tenhou-to-MJAI logs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  {name = "OpenAI Codex"}
+]
+dependencies = [
+  "numpy>=2.0",
+  "pandas>=2.2",
+  "pyarrow>=16.0",
+  "pytest>=8.0",
+  "PyYAML>=6.0",
+  "riichienv>=0.4.8",
+  "torch>=2.5",
+  "websockets>=14.0",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

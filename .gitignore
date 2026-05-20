@@ -1,0 +1,37 @@
+# Python caches and local build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local editor and environment files
+.vscode/
+.idea/
+.env
+.env.*
+*.token
+*.secret
+
+# Project data, generated indices, logs, and trained model artifacts
+data/
+runs/
+logs/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.mjson
+*.parquet
+
+# Vendored external projects / large third-party assets
+third_party/
+
+# OS metadata
+.DS_Store
+Thumbs.db
